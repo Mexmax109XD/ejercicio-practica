@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Directorio de Emprendimientos Locales</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!--
+    EJERCICIO (parte 1): esta página tiene errores. Tu misión es encontrarlos y arreglarlos.
+
+    Así debería verse cuando esté bien:
+      - Un título rojo grande y un párrafo con solo una frase resaltada en amarillo
+      - Una frase en cursiva azul oscuro (gastronomía, comercio y servicios)
+      - Una lista de rubros en forma de etiquetas redondeadas
+      - Un enlace rojo que se pueda hacer clic
+      - Un contador y un botón rojo redondeado (que todavía no hace nada)
+
+    Pistas:
+      1. Abre el archivo en el navegador y fíjate en qué se ve raro.
+      2. Abre la consola con F12 y lee los mensajes en rojo (pestaña Console).
+         También revisa la pestaña Network: ¿hay algún archivo en rojo?
+      3. Arregla de a un error por vez y recarga la página.
+      4. Cuando termines, anota con tus palabras por qué fallaba cada cosa.
+
+    EJERCICIO (parte 2): cuando la página esté arreglada, abre el archivo
+    script.js y sigue las instrucciones que hay dentro.
+
+    EJERCICIO (parte 3): abre estilos.css y juega con la "zona de práctica"
+    del final del archivo.
+  -->
+
+  <h1>Municipalidad de Rancagua</h1>
+  <h2>Directorio de Emprendimientos Locales</h2>
+
+  <p>Este directorio reúne a los emprendedores y PYMES de la comuna, <strong>para que los vecinos conozcan y apoyen el comercio local.</strong></p>
+  <p>Puedes encontrar negocios de <em>gastronomía, comercio y servicios</em> cerca de ti.</p>
+
+  <h2>Rubros</h2>
+  <ul>
+    <li>Gastronomía</li>
+    <li>Comercio</li>
+    <li>Servicios</li>
+    <li>Artesanía</li>
+  </ul>
+
+  <h2>Más información</h2>
+  <p><a href="https://www.example.com">Sitio de la municipalidad</a></p>
+
+  <h2>Emprendimientos registrados</h2>
+  <p>Total: <span id="contador">0</span></p>
+  <button id="btn-sumar" class="botn">Registrar emprendimiento</button>
+  <button id="btn-reiniciar" class="botn" type="button">Reiniciar</button>
+  <p id="mensaje"></p>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

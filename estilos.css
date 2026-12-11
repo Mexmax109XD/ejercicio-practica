@@ -1,0 +1,154 @@
+|/* ============================================================
+   ESTILOS DE LA PÁGINA
+   Este archivo controla cómo se VE la página (colores, tamaños,
+   espacios). El HTML dice QUÉ hay, el CSS dice CÓMO se ve.
+
+   Cada regla se escribe así:
+       selector {
+         propiedad: valor;
+       }
+
+   Hay tres tipos de selectores que usamos acá:
+     - por etiqueta:  h1 { ... }        (afecta a todos los h1)
+     - por clase:     .boton { ... }    (afecta a lo que tenga class="boton")
+     - por id:        #contador { ... } (afecta a lo que tenga id="contador")
+   ============================================================ */
+
+
+/* ------------------------------------------------------------
+   1. VARIABLES (¡empieza por acá!)
+   Cambia estos valores y mira cómo cambia toda la página.
+   Los colores se pueden escribir como #1e6fd9 o con nombre (red, teal...)
+   ------------------------------------------------------------ */
+:root {
+  --color-principal: #c8102e;   /* rojo institucional: títulos, botón y detalles */
+  --color-oscuro: #8f0b20;      /* rojo más oscuro, para cuando pasas el mouse */
+  --color-secundario: #003366;  /* azul oscuro, para contrastar con el rojo */
+  --color-fondo: #fdf6f6;       /* fondo de la página */
+  --color-texto: #26323f;       /* color del texto normal */
+  --color-destacado: #ffe066;   /* amarillo de la negrita */
+  --fuente: "Segoe UI", Arial, sans-serif;
+}
+
+
+/* ------------------------------------------------------------
+   2. LA PÁGINA COMPLETA
+   ------------------------------------------------------------ */
+body {
+  font-family: var(--fuente);
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+  max-width: 720px;      /* ancho máximo del contenido */
+  margin: 0 auto;        /* "auto" a los lados = centrado */
+  padding: 32px 20px;    /* espacio entre el borde y el contenido */
+  line-height: 1.6;      /* espacio entre líneas de texto */
+}
+
+
+/* ------------------------------------------------------------
+   3. TÍTULOS
+   ------------------------------------------------------------ */
+h1 {
+  color: var(--color-principal);
+  font-size: 2.2rem;
+  margin-bottom: 0;
+}
+
+h2 {
+  border-left: 6px solid var(--color-principal);  /* barrita a la izquierda */
+  padding-left: 12px;
+  margin-top: 32px;
+}
+
+
+/* ------------------------------------------------------------
+   4. TEXTO
+   Truco: la negrita queda con fondo amarillo para que se note
+   rápido si una etiqueta quedó mal cerrada.
+   ------------------------------------------------------------ */
+strong {
+  background-color: var(--color-destacado);
+  padding: 0 4px;
+}
+
+em {
+  color: var(--color-secundario);   /* azul oscuro */
+}
+
+
+/* ------------------------------------------------------------
+   5. LISTA (se ve como "etiquetas" o chips)
+   ------------------------------------------------------------ */
+ul {
+  list-style: none;     /* quita los puntitos */
+  padding: 0;
+  display: flex;        /* pone los elementos uno al lado del otro */
+  flex-wrap: wrap;      /* si no caben, pasan a la línea de abajo */
+  gap: 10px;            /* espacio entre elementos */
+}
+
+li {
+  background-color: white;
+  border: 2px solid var(--color-principal);
+  border-radius: 999px;   /* bordes totalmente redondeados */
+  padding: 6px 16px;
+}
+
+
+/* ------------------------------------------------------------
+   6. ENLACES
+   ------------------------------------------------------------ */
+a {
+  color: var(--color-principal);
+  font-weight: bold;
+}
+
+a:hover {                      /* ":hover" = cuando pasas el mouse por encima */
+  color: var(--color-oscuro);
+}
+
+
+/* ------------------------------------------------------------
+   7. CONTADOR (selector por id) Y BOTÓN (selector por clase)
+   ------------------------------------------------------------ */
+#contador {
+  display: inline-block;
+  min-width: 2.5rem;
+  padding: 4px 12px;
+  background-color: var(--color-principal);
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.boton {
+  background-color: var(--color-principal);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;     /* cambia el mouse a una manito */
+}
+
+.boton:hover {
+  background-color: var(--color-oscuro);
+}
+
+.boton:active {        /* ":active" = mientras haces clic */
+  transform: scale(0.97);
+}
+
+
+/* ------------------------------------------------------------
+   8. ZONA DE PRÁCTICA
+   Cuando la página ya esté arreglada, prueba esto:
+     - Cambia --color-principal por #1e6fd9 (azul) o #0f9d58 (verde).
+     - Centra el título: agrega "text-align: center;" dentro de h1.
+     - Cambia el border-radius del botón a 0 y luego a 30px.
+     - Haz que cada li crezca al pasar el mouse:
+           li:hover { transform: scale(1.1); }
+     - Crea tu propia clase, por ejemplo .grande { font-size: 1.5rem; },
+       y agrégala en el HTML a algún párrafo con class="grande".
+   ------------------------------------------------------------ */
